@@ -15,7 +15,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
     "jose": "^5.9.0",
-    "mcp-helmet": "file:../../../../../../../tmp/mcp-helmet-0.1.0-alpha.7.tgz",
+    "mcp-helmet": "^0.1.0-alpha.7",
     "zod": "^3.24.0"
   },
   "devDependencies": {
